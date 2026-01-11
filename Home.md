@@ -7,10 +7,11 @@
 ## 診断結果
 [こちら](https://github.com/barbapa21/assessment/wiki/Results)
 
-### これはh3タグです
 [こちらのリンクから遊べます](https://barbapa21.github.io/assessment/assessment.html)
 
 **太字です。**
+
+### これはh3タグです
 
 <b> これも太字 </b>
 これは普通
