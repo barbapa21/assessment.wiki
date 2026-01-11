@@ -7,6 +7,7 @@
 ## 診断結果
 [こちら](https://github.com/barbapa21/assessment/wiki/Results)
 
+## リンク
 [こちらのリンクから遊べます](https://barbapa21.github.io/assessment/assessment.html)
 
 **太字です。**
