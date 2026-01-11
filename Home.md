@@ -5,7 +5,7 @@
 あなたの名前を入力して診断するボタンを押してください。
 
 ## 診断結果
-[こちら](https://github.com/barbapa21/assessment/wiki/Result)
+[こちら](https://github.com/barbapa21/assessment/wiki/Results)
 
 ### これはh3タグです
 [こちらのリンクから遊べます](https://barbapa21.github.io/assessment/assessment.html)
