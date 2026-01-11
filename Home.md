@@ -6,3 +6,9 @@
 
 ### これはh3タグです
 [こちらのリンクから遊べます](https://barbapa21.github.io/assessment/assessment.html)
+
+**太字です。**
+
+<b> これも太字 </b>
+これは普通
+
